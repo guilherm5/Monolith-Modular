@@ -1,0 +1,100 @@
+# Binários
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+bin/
+dist/
+build/
+
+# Test binary, built with `go test -c`
+*.test
+
+# Output of the go coverage tool
+*.out
+coverage.html
+coverage.txt
+
+# Go workspace file
+go.work
+go.work.sum
+
+# Dependências
+vendor/
+
+# Arquivos de ambiente
+.env
+.env.local
+.env.*.local
+.env.production
+.env.development
+
+# IDEs e editores
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Logs
+*.log
+logs/
+*.log.*
+
+# Arquivos temporários
+tmp/
+temp/
+*.tmp
+
+# Arquivos de sistema
+Thumbs.db
+.DS_Store
+desktop.ini
+
+# Arquivos de backup
+*.bak
+*.backup
+*~
+
+# Arquivos de configuração local
+config.local.yaml
+config.local.yml
+config.local.json
+
+# Arquivos de teste
+test.db
+test.sqlite
+*.test.db
+
+# Arquivos de migração temporários
+*.sql.bak
+migrations/*.down.sql
+
+# Certificados e chaves (nunca commitar!)
+*.pem
+*.key
+*.crt
+*.cert
+*.p12
+*.pfx
+
+# Arquivos de debug
+debug
+*.debug
+
+# Air (live reload) - se usar
+tmp/
+
+# Profiling
+*.prof
+*.pprof
+
+# Arquivos gerados
+*.generated.go
+*.pb.go
+
+# Arquivos de documentação gerados
+docs/_build/
+site/
