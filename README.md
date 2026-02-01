@@ -347,7 +347,7 @@ Este projeto está sob a licença MIT. Veja o arquivo `LICENSE` para mais detalh
 **Seu Nome**
 
 - GitHub: @guilherm5
-- LinkedIn: https://linkedin.com/in/guilherm5
+- LinkedIn: https://linkedin.com/in/guilherm5](https://www.linkedin.com/in/guilherme-rodrigues5/
 
 ## 🙏 Agradecimentos
 
@@ -358,3 +358,4 @@ Este projeto está sob a licença MIT. Veja o arquivo `LICENSE` para mais detalh
 ---
 
 ⭐ Se este projeto foi útil, considere dar uma estrela!
+
